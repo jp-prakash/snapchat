@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SnapVibe</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff9d9;
+      text-align: center;
+    }
+
+    header {
+      background: #ffeb3b;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .camera {
+      margin: 25px auto;
+      width: 90%;
+      height: 400px;
+      background: #222;
+      border-radius: 25px;
+      display: flex;
+      align-items: end;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .capture {
+      width: 75px;
+      height: 75px;
+      border: 7px solid white;
+      border-radius: 50%;
+      background: #ffeb3b;
+      cursor: pointer;
+    }
+
+    h2 {
+      margin: 20px;
+    }
+
+    .stories {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .story {
+      width: 75px;
+      height: 75px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #ff9800, #ffeb3b);
+      border: 4px solid #ffca28;
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+    }
+
+    nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: white;
+      display: flex;
+      justify-content: space-around;
+      padding: 18px 5px;
+      box-shadow: 0 -2px 10px #ddd;
+    }
+
+    nav button {
+      border: none;
+      background: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>👻 SnapVibe</header>
+
+<h2>Camera</h2>
+
+<div class="camera">
+  <button class="capture" onclick="takeSnap()"></button>
+</div>
+
+<h2>Friends' Stories</h2>
+
+<div class="stories">
+  <div class="story">A</div>
+  <div class="story">B</div>
+  <div class="story">C</div>
+  <div class="story">D</div>
+</div>
+
+<nav>
+  <button onclick="showPage('Camera')">📸 Camera</button>
+  <button onclick="showPage('Chats')">💬 Chats</button>
+  <button onclick="showPage('Stories')">⭕ Stories</button>
+  <button onclick="showPage('Profile')">👤 Profile</button>
+</nav>
+
+<script>
+  function takeSnap() {
+    alert("Snap captured! 📸");
+  }
+
+  function showPage(page) {
+    alert("Opening " + page);
+  }
+</script>
+
+</body>
+</html>
